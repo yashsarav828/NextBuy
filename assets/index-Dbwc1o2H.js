@@ -20,4 +20,4 @@ Please change the parent <Route path="${K}"> to <Route path="${K==="/"?"*":`${K}
         max-w-6xl mx-auto \r
         grid grid-cols-1 \r
         lg:grid-cols-[2fr_1fr] gap-6\r
-      `,children:[Y.jsx("div",{className:"space-y-4",children:c.map(f=>Y.jsx(AS,{item:f},f.id))}),Y.jsx("div",{className:"lg:sticky lg:top-4",children:Y.jsx(OS,{})})]})})},NS=rS({reducer:{items:TS,bag:bS}}),wS=I1([{path:"/",element:Y.jsx(zS,{}),children:[{path:"/",element:Y.jsx(RS,{})},{path:"/bag",element:Y.jsx(CS,{})}]}]);Lg.createRoot(document.getElementById("root")).render(Y.jsx(Db,{store:NS,children:Y.jsx(db,{router:wS})}));
+      `,children:[Y.jsx("div",{className:"space-y-4",children:c.map(f=>Y.jsx(AS,{item:f},f.id))}),Y.jsx("div",{className:"lg:sticky lg:top-4",children:Y.jsx(OS,{})})]})})},NS=rS({reducer:{items:TS,bag:bS}}),wS=I1([{path:"/",element:Y.jsx(zS,{}),children:[{path:"/NextBuy",element:Y.jsx(RS,{})},{path:"/bag",element:Y.jsx(CS,{})}]}]);Lg.createRoot(document.getElementById("root")).render(Y.jsx(Db,{store:NS,children:Y.jsx(db,{router:wS})}));
