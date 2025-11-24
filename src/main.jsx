@@ -12,11 +12,11 @@ const router = createBrowserRouter([{
   path: "/",
   element: <App/>,
   children:[{
-    path: '/NextBuy',
+    path: 'NextBuy',
     element: <Home/>,
   },
 {
- path: '/bag',
+ path: 'bag',
     element: <Bag/>, 
 }]
 }])

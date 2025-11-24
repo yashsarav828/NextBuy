@@ -12,7 +12,7 @@ const Header = () => {
       <div className="flex items-center justify-between gap-4 max-w-[1400px] mx-auto">
 
         <div className='flex flex-col'>
-        <Link className='text-xl font-bold' href="/">NextBuy 🛍️
+        <Link className='text-xl font-bold' to='/NextBuy'>NextBuy 🛍️
 </Link>
         <span className='text-sm'>Explore items</span>
         </div>
