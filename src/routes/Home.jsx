@@ -8,7 +8,6 @@ const Home = () => {
    
 const [loading, setloading] = useState(false)
 const items = useSelector(store => store.items)
-console.log("ITEMS LENGTH:", items.length)
 const dispatch = useDispatch()
 
   useEffect(() => {

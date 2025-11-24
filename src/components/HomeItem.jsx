@@ -8,7 +8,6 @@ const Homeitems = ({ item }) => {
 
   const bagItems =useSelector(store=> store.bag);
   const element = bagItems.indexOf(item.id) >=  0;
-  console.log(item.id,element)
   const dispatch = useDispatch()
 
   const handleAddToBag = ()=>{
